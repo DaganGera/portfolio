@@ -279,6 +279,6 @@ export const offHours = [
     name: 'Markow Studios',
     line: 'A small freelance studio in Chennai: websites, posters and automation for local businesses.',
     href: 'https://markowstudios.vercel.app/',
-    cta: 'See the studio site code',
+    cta: 'See the portfolio',
   },
 ];
